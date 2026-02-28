@@ -8,7 +8,7 @@ from agno.tools.exa import ExaTools
 load_dotenv()
 
 agent = Agent(
-    model=Gemini("gemini-2.0-flash", api_key="AIzaSyCWznUz8cnPCkzJ6Bu9ikQGWF6kc-ZUu9k"),
+    model=Gemini("gemini-2.0-flash", api_key=""),
     storage=YamlStorage(dir_path="agent_sessions_yaml"),
     tools=[ExaTools(answer=True)],
     add_history_to_messages=True,
